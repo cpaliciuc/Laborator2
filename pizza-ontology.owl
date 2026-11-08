@@ -1,0 +1,292 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="https://example.org/recommender-systems/pizza-ontology#"
+     xml:base="https://example.org/recommender-systems/pizza-ontology"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:pizza-ontology="https://example.org/recommender-systems/pizza-ontology#">
+    <owl:Ontology rdf:about="https://example.org/recommender-systems/pizza-ontology"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#createdBy -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/recommender-systems/pizza-ontology#createdBy"/>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#hasTopping -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/recommender-systems/pizza-ontology#hasTopping">
+        <rdfs:domain rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+        <rdfs:range rdf:resource="https://example.org/recommender-systems/pizza-ontology#PizzaTopping"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#recommendedWith -->
+
+    <owl:ObjectProperty rdf:about="https://example.org/recommender-systems/pizza-ontology#recommendedWith">
+        <rdfs:domain rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+        <rdfs:range rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#hasCalories -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/recommender-systems/pizza-ontology#hasCalories">
+        <rdfs:domain rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#hasPrice -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/recommender-systems/pizza-ontology#hasPrice">
+        <rdfs:domain rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#hasUserHash -->
+
+    <owl:DatatypeProperty rdf:about="https://example.org/recommender-systems/pizza-ontology#hasUserHash">
+        <rdfs:domain rdf:resource="https://example.org/recommender-systems/pizza-ontology#Student"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#AussiePizza -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#AussiePizza">
+        <rdfs:subClassOf rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/recommender-systems/pizza-ontology#hasTopping"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/recommender-systems/pizza-ontology#CheeseTopping"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/recommender-systems/pizza-ontology#hasTopping"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/recommender-systems/pizza-ontology#EggTopping"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/recommender-systems/pizza-ontology#hasTopping"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/recommender-systems/pizza-ontology#HamTopping"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/recommender-systems/pizza-ontology#hasTopping"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/recommender-systems/pizza-ontology#TomatoTopping"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#CheeseTopping -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#CheeseTopping">
+        <rdfs:subClassOf rdf:resource="https://example.org/recommender-systems/pizza-ontology#PizzaTopping"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#EggTopping -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#EggTopping">
+        <rdfs:subClassOf rdf:resource="https://example.org/recommender-systems/pizza-ontology#PizzaTopping"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#HamTopping -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#HamTopping">
+        <rdfs:subClassOf rdf:resource="https://example.org/recommender-systems/pizza-ontology#PizzaTopping"/>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#MargheritaPizza -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#MargheritaPizza">
+        <rdfs:subClassOf rdf:resource="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/recommender-systems/pizza-ontology#hasTopping"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/recommender-systems/pizza-ontology#CheeseTopping"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="https://example.org/recommender-systems/pizza-ontology#hasTopping"/>
+                <owl:someValuesFrom rdf:resource="https://example.org/recommender-systems/pizza-ontology#TomatoTopping"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:comment xml:lang="en">According to legend, in 1889, the Margherita Pizza was created and named after Queen Margherita.</rdfs:comment>
+    </owl:Class>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#Pizza -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#Pizza"/>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#PizzaTopping -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#PizzaTopping"/>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#Student -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#Student"/>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#TomatoTopping -->
+
+    <owl:Class rdf:about="https://example.org/recommender-systems/pizza-ontology#TomatoTopping">
+        <rdfs:subClassOf rdf:resource="https://example.org/recommender-systems/pizza-ontology#PizzaTopping"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#aussiePizza1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#aussiePizza1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#AussiePizza"/>
+        <createdBy rdf:resource="https://example.org/recommender-systems/pizza-ontology#student1"/>
+        <hasTopping rdf:resource="https://example.org/recommender-systems/pizza-ontology#cheddar1"/>
+        <hasTopping rdf:resource="https://example.org/recommender-systems/pizza-ontology#egg1"/>
+        <hasTopping rdf:resource="https://example.org/recommender-systems/pizza-ontology#ham1"/>
+        <hasTopping rdf:resource="https://example.org/recommender-systems/pizza-ontology#tomato1"/>
+        <hasCalories rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1050</hasCalories>
+        <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11.00</hasPrice>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#cheddar1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#cheddar1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#CheeseTopping"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#egg1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#egg1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#EggTopping"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#ham1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#ham1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#HamTopping"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#margheritaPizza1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#margheritaPizza1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#MargheritaPizza"/>
+        <createdBy rdf:resource="https://example.org/recommender-systems/pizza-ontology#student1"/>
+        <hasTopping rdf:resource="https://example.org/recommender-systems/pizza-ontology#mozzarella1"/>
+        <hasTopping rdf:resource="https://example.org/recommender-systems/pizza-ontology#tomato1"/>
+        <recommendedWith rdf:resource="https://example.org/recommender-systems/pizza-ontology#aussiePizza1"/>
+        <hasCalories rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">720</hasCalories>
+        <hasPrice rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8.50</hasPrice>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#mozzarella1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#mozzarella1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#CheeseTopping"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#student1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#student1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#Student"/>
+        <hasUserHash>9afd179b7fc34fa56bd6edf66089701ee02c0006e66226f3de0729128dac44e0</hasUserHash>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- https://example.org/recommender-systems/pizza-ontology#tomato1 -->
+
+    <owl:NamedIndividual rdf:about="https://example.org/recommender-systems/pizza-ontology#tomato1">
+        <rdf:type rdf:resource="https://example.org/recommender-systems/pizza-ontology#TomatoTopping"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.13) https://github.com/owlcs/owlapi -->
+
